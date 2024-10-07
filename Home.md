@@ -16,3 +16,6 @@ This wiki covers specifically only the current software/hardware implementation.
 
 CONTENTS
 =======================
+
+## Fun stuff
+My blog (and other projects i do)
