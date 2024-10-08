@@ -34,7 +34,7 @@ sampletoymain::switchRuntimeLogic()
 
 interrupts::dacLoadNext()
 
-## runtimeAssets (variables declared and accessed in main)
+### runtimeAssets (variables declared and accessed in main)
 **boolean:**
 _debug_
 bool first_loop_iteration
