@@ -37,23 +37,23 @@ interrupts::dacLoadNext()
 ### runtimeAssets (variables declared and accessed in main)
 **boolean:**
 _debug_
-bool first_loop_iteration
-bool temp_in_use
+* bool first_loop_iteration
+* bool temp_in_use
 
 _control_
-bool loop_mode_play_edit
+* bool loop_mode_play_edit
 
 **int**
 _debug_
-int temp_generic
+* int temp_generic
 
 _important, functional, memory allocations_
-uint16_t dac_buffer[DAC_BUFFER_SIZE]
+* uint16_t dac_buffer[DAC_BUFFER_SIZE]
 
 **Struct based**
-playlist instance_playlist
-masterchannel session_master_channel
-channel sub_channels[TOTAL_CHANNELS]
+* playlist instance_playlist
+* masterchannel session_master_channel
+* channel sub_channels[TOTAL_CHANNELS]
 
 ### tests
 tests::mainTestCounterOverDACBus(double timeFactor)
