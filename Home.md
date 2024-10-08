@@ -68,9 +68,9 @@ _important, functional, memory allocations_
 * debug::DumpChannelData(const Channel *target, uint8_t channel_number)
 * debug::DumpMasterData(const MasterChannel *target)
 
-## Structs
+# Structs
 
-## Macros
+# Macros
 
 # Formatting guide (Wiki)
 * nothing here right now, will add as i standardise the format of the wiki
