@@ -73,7 +73,7 @@ debug::DumpMasterData(const MasterChannel *target)
 
 ## Macros
 
-#Formatting guide (Wiki)
+# Formatting guide (Wiki)
 nothing here right now, will add as i standardise the format of the wiki
 
 # Fun stuff
