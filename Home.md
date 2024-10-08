@@ -25,8 +25,8 @@ void setup()
 void loop() / void realloop **!may be called realloop in a development branch**
 void testloop() **!may be void loop in a development branch**
 
-## Other callable runtime functions (in main), by assigned namespace
-### sampletoyMain @todo MAKE THIS LOWERCASE [update, fixed in fabian 8/10 branch]
+## Other callable runtime functions and variables (in main), by assigned namespace
+### sampletoyMain
 
 sampletoymain::switchRuntimeLogic()
 
@@ -35,10 +35,7 @@ sampletoymain::switchRuntimeLogic()
 interrupts::dacLoadNext()
 
 ## runtimeAssets (variables declared and accessed in main)
-
-
-
-### boolean
+**boolean:**
 _debug_
 bool first_loop_iteration
 bool temp_in_use
@@ -46,7 +43,31 @@ bool temp_in_use
 _control_
 bool loop_mode_play_edit
 
-### int
+**int**
+_debug_
+int temp_generic
+
+_important, functional, memory allocations_
+uint16_t dac_buffer[DAC_BUFFER_SIZE]
+
+**Struct based**
+playlist instance_playlist
+masterchannel session_master_channel
+channel sub_channels[TOTAL_CHANNELS]
+
+### tests
+tests::mainTestCounterOverDACBus(double timeFactor)
+tests::mainTestAudioSynthesis()
+tests::mainTestChannelFunctionalities()
+tests::mainTestPWMIndependence()
+tests::mainTestInterruptFunctionality()
+tests::mainReportInterruptOnPin()
+tests::mainTestMathSynthesisPipeline()
+tests::mainTestPlaylistFunctionalities()
+
+### debug
+debug::DumpChannelData(const Channel *target, uint8_t channel_number)
+debug::DumpMasterData(const MasterChannel *target)
 
 ## Structs
 
