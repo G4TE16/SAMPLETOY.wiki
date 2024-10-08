@@ -14,7 +14,7 @@ For an actual technical documentation see [here](https://docs.google.com/documen
 
 This wiki covers specifically only the current software/hardware implementation. It is not intended to brief on the project, as much as be used as a reference for developers, as to the many functions and "stuff" within the software components of this project.
 
-**CONTENTS**
+**CONTENTS BELOW**
 
 # main.cpp
 Design @todo
