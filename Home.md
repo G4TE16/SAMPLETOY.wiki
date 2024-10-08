@@ -21,9 +21,9 @@ CONTENTS
 Design @todo
 
 ### Important functions
-1. void setup()
-2. void loop() / void realloop **!may be called realloop in a development branch**
-3. void testloop() **!may be void loop in a development branch**
+* void setup()
+* void loop() / void realloop **!may be called realloop in a development branch**
+* void testloop() **!may be void loop in a development branch**
 
 ## Other callable runtime functions and variables (in main), by assigned namespace
 ### sampletoyMain
