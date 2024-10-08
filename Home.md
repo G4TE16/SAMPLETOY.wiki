@@ -17,5 +17,10 @@ This wiki covers specifically only the current software/hardware implementation.
 CONTENTS
 =======================
 
+## The main loop, main()
+Design
+### Important functions
+### Other callable runtime functions
+
 ## Fun stuff
 My blog (and other projects i do)
