@@ -56,25 +56,25 @@ _important, functional, memory allocations_
 * channel sub_channels[TOTAL_CHANNELS]
 
 ### tests
-tests::mainTestCounterOverDACBus(double timeFactor)
-tests::mainTestAudioSynthesis()
-tests::mainTestChannelFunctionalities()
-tests::mainTestPWMIndependence()
-tests::mainTestInterruptFunctionality()
-tests::mainReportInterruptOnPin()
-tests::mainTestMathSynthesisPipeline()
-tests::mainTestPlaylistFunctionalities()
+* tests::mainTestCounterOverDACBus(double timeFactor)
+* tests::mainTestAudioSynthesis()
+* tests::mainTestChannelFunctionalities()
+* tests::mainTestPWMIndependence()
+* tests::mainTestInterruptFunctionality()
+* tests::mainReportInterruptOnPin()
+* tests::mainTestMathSynthesisPipeline()
+* tests::mainTestPlaylistFunctionalities()
 
 ### debug
-debug::DumpChannelData(const Channel *target, uint8_t channel_number)
-debug::DumpMasterData(const MasterChannel *target)
+* debug::DumpChannelData(const Channel *target, uint8_t channel_number)
+* debug::DumpMasterData(const MasterChannel *target)
 
 ## Structs
 
 ## Macros
 
 # Formatting guide (Wiki)
-nothing here right now, will add as i standardise the format of the wiki
+* nothing here right now, will add as i standardise the format of the wiki
 
 # Fun stuff
 My blog (and other projects i do)
