@@ -17,10 +17,40 @@ This wiki covers specifically only the current software/hardware implementation.
 CONTENTS
 =======================
 
-## The main loop, main()
-Design
+## main.cpp
+Design @todo
+
 ### Important functions
-### Other callable runtime functions
+void setup()
+void loop() / void realloop **!may be called realloop in a development branch**
+void testloop() **!may be void loop in a development branch**
+
+## Other callable runtime functions (in main), by assigned namespace
+### sampletoyMain @todo MAKE THIS LOWERCASE [update, fixed in fabian 8/10 branch]
+
+sampletoymain::switchRuntimeLogic()
+
+### interrupts 
+
+interrupts::dacLoadNext()
+
+## runtimeAssets (variables declared and accessed in main)
+
+
+
+### boolean
+_debug_
+bool first_loop_iteration
+bool temp_in_use
+
+_control_
+bool loop_mode_play_edit
+
+### int
+
+## Structs
+
+## Macros
 
 ## Fun stuff
 My blog (and other projects i do)
