@@ -68,7 +68,44 @@ _important, functional, memory allocations_
 * debug::DumpChannelData(const Channel *target, uint8_t channel_number)
 * debug::DumpMasterData(const MasterChannel *target)
 
+# SampletoyChannel.c/h
+## structs
+* channel
+* masterchannel
+## functions
+### intended Channel methods
+* uint32_t channelGetLevelLeft(const channel* target)
+* uint32_t channelGetLevelRight(const channel* target)
+* uint8_t channelGetGain(const channel* target)
+* uint8_t channelGetLR(const channel* target)
+* uint8_t channelGetMonoSide(const channel* target)
+* void reinitialiseChannel(const channel* target)
+* void setChannelLevel(channel* target, uint32_t new_level_left, uint32_t new_level_right)
+* void setChannelGain(channel* target, uint8_t new_gain)
+* void setChannelLR(channel* target, uint8_t new_LR)
+* void setChannelMS(channel* target, uint8_t new_MS)
+
+### intended MasterChannel methods
+* uint32_t masterGetLevelLeft(const masterchannel* target)
+* uint32_t masterGetLevelRight(const masterchannel* target)
+* uint8_t masterGetGain(const masterchannel* target)
+* float masterGetPrescale(const masterchannel* target)
+* uint8_t masterGetMS(const masterchannel* target)
+* void masterSetLevel(masterchannel* target, uint32_t new_level_left, uint32_t new_level_right)
+* void addSignalToMasterLevelLeft(masterchannel* target, uint32_t new_level)
+* void addSignalToMasterLevelRight(masterchannel* target, uint32_t new_level)
+* void resetMasterLevelToMiddle(masterchannel* target)
+* void masterSetGain(masterchannel* target, uint8_t new_gain)
+* void masterSetPrescale(masterchannel* target, float new_prescaler)
+* void masterSetMS(masterchannel* target, uint8_t new_MS)
+* void reinitialiseMasterChannel(masterchannel* target)
+
+
+
+
 # Structs
+* channel (typedef Channel)
+* masterchannel (typedef MasterChannel)
 
 # Macros
 
